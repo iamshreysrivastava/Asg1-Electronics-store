@@ -1,0 +1,18 @@
+.banner {
+    display: block;
+    margin: 0 auto;
+    width: 960px;
+    height: 275px;
+    border: 1px solid black;
+}
+
+nav {
+    text-align: center;
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 15px;
+    font-family: Arial, sans-serif;
+}
